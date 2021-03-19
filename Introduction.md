@@ -13,6 +13,8 @@ The initial design process started with a rough square with ideas for the abilit
 
 The game has the coin collection concept with a hidden bonus shield that will grant the player 100 gold if found. The game is bottom-up format where the player has to collect coins and dodge enemy projectiles and climb all the way up to exit the level. 
 
+The game has 3 enemies on the level. the enemies have varying fire-rate to make the game have a random action. The Game is set up with simple controls and objectives.
+
 
 **Future Development:**
 For initial development the game only 3 stages in the level but if any future updates, there can be an increase in height and adding more difficulty like a slippery environment, a stage with traps and many more.
