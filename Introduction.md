@@ -26,3 +26,4 @@ External assets:
 4. https://opengameart.org/content/platformer-art-deluxe by Kenney
 5. Post Processing by Unity
 6. Game Jam Menu Template by Unity
+7. Simple rotating coin by sacio
